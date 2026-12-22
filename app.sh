@@ -1,7 +1,11 @@
 #!/bin/bash
-echo "hello sharaf devops"
-echo "Hello from Jenkins"
 
-echo "Application is running"
+echo "Starting Application"
+echo "Application Version: 1.0"
 
+echo "Environment: $ENVIRONMENT"
+
+echo "Current Date:"
 date
+
+echo "Application Finished"
