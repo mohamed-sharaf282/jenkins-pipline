@@ -1,0 +1,40 @@
+pipeline {
+
+    agent any
+
+    stages {
+
+        stage('Welcome') {
+            steps {
+                echo 'Welcome to Jenkins Pipeline'
+            }
+        }
+
+        stage('Linux Information') {
+            steps {
+                sh '''
+                    echo "Current User:"
+                    whoami
+
+                    echo "Hostname:"
+                    hostname
+
+                    echo "Current Directory:"
+                    pwd
+
+                    echo "Date:"
+                    date
+
+                    echo "Disk Usage:"
+                    df -h
+                '''
+            }
+        }
+
+        stage('Finish') {
+            steps {
+                echo 'Pipeline Completed Successfully'
+            }
+        }
+    }
+}
