@@ -38,3 +38,16 @@ pipeline {
         }
     }
 }
+post {
+    always {
+        echo 'Cleaning up'
+    }
+
+    success {
+        echo 'Deployment successful'
+    }
+
+    failure {
+        echo 'Check Console Output'
+    }
+}
